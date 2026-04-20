@@ -1,0 +1,16 @@
+# 忽略巨大的训练数据、预处理中间件和模型结果目录
+nnUNet_preprocessed/
+nnUNet_raw/
+nnUNet_results/
+Predict_nnUNet/
+raw_data/
+bundles/
+
+# 忽略模型权重文件（极易超过 100MB）
+*.pth
+*.model
+*.zip
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc

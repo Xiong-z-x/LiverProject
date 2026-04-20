@@ -1,0 +1,1077 @@
+{
+    "channel_names": {
+        "0": "ct"
+    },
+    "description": "",
+    "file_ending": ".nii.gz",
+    "labels": {
+        "background": 0,
+        "spleen": 1,
+        "kidneys": 2,
+        "pancreas": 3,
+        "stomach": 4,
+        "heart": 5,
+        "duodenum": 6,
+        "tumsomething": 7,
+        "liver": 8,
+        "tumor": 9
+    },
+    "licence": "hands_off",
+    "name": "BAMF",
+    "numTest": 0,
+    "numTraining": 262,
+    "reference": "",
+    "release": "0.0",
+    "tensorImageSize": "3D",
+    "test": [],
+    "training": [
+        {
+            "image": "./imagesTr/CT0000.nii.gz",
+            "label": "./labelsTr/CT0000.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0001.nii.gz",
+            "label": "./labelsTr/CT0001.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0002.nii.gz",
+            "label": "./labelsTr/CT0002.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0003.nii.gz",
+            "label": "./labelsTr/CT0003.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0004.nii.gz",
+            "label": "./labelsTr/CT0004.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0005.nii.gz",
+            "label": "./labelsTr/CT0005.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0006.nii.gz",
+            "label": "./labelsTr/CT0006.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0007.nii.gz",
+            "label": "./labelsTr/CT0007.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0008.nii.gz",
+            "label": "./labelsTr/CT0008.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0009.nii.gz",
+            "label": "./labelsTr/CT0009.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0010.nii.gz",
+            "label": "./labelsTr/CT0010.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0011.nii.gz",
+            "label": "./labelsTr/CT0011.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0012.nii.gz",
+            "label": "./labelsTr/CT0012.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0013.nii.gz",
+            "label": "./labelsTr/CT0013.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0014.nii.gz",
+            "label": "./labelsTr/CT0014.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0015.nii.gz",
+            "label": "./labelsTr/CT0015.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0016.nii.gz",
+            "label": "./labelsTr/CT0016.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0017.nii.gz",
+            "label": "./labelsTr/CT0017.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0018.nii.gz",
+            "label": "./labelsTr/CT0018.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0019.nii.gz",
+            "label": "./labelsTr/CT0019.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0020.nii.gz",
+            "label": "./labelsTr/CT0020.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0021.nii.gz",
+            "label": "./labelsTr/CT0021.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0022.nii.gz",
+            "label": "./labelsTr/CT0022.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0023.nii.gz",
+            "label": "./labelsTr/CT0023.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0024.nii.gz",
+            "label": "./labelsTr/CT0024.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0025.nii.gz",
+            "label": "./labelsTr/CT0025.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0026.nii.gz",
+            "label": "./labelsTr/CT0026.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0027.nii.gz",
+            "label": "./labelsTr/CT0027.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0028.nii.gz",
+            "label": "./labelsTr/CT0028.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0029.nii.gz",
+            "label": "./labelsTr/CT0029.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0030.nii.gz",
+            "label": "./labelsTr/CT0030.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0031.nii.gz",
+            "label": "./labelsTr/CT0031.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0032.nii.gz",
+            "label": "./labelsTr/CT0032.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0033.nii.gz",
+            "label": "./labelsTr/CT0033.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0034.nii.gz",
+            "label": "./labelsTr/CT0034.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0035.nii.gz",
+            "label": "./labelsTr/CT0035.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0036.nii.gz",
+            "label": "./labelsTr/CT0036.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0037.nii.gz",
+            "label": "./labelsTr/CT0037.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0038.nii.gz",
+            "label": "./labelsTr/CT0038.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0039.nii.gz",
+            "label": "./labelsTr/CT0039.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0040.nii.gz",
+            "label": "./labelsTr/CT0040.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0041.nii.gz",
+            "label": "./labelsTr/CT0041.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0042.nii.gz",
+            "label": "./labelsTr/CT0042.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0043.nii.gz",
+            "label": "./labelsTr/CT0043.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0044.nii.gz",
+            "label": "./labelsTr/CT0044.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0045.nii.gz",
+            "label": "./labelsTr/CT0045.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0046.nii.gz",
+            "label": "./labelsTr/CT0046.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0047.nii.gz",
+            "label": "./labelsTr/CT0047.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0048.nii.gz",
+            "label": "./labelsTr/CT0048.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0049.nii.gz",
+            "label": "./labelsTr/CT0049.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0050.nii.gz",
+            "label": "./labelsTr/CT0050.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0051.nii.gz",
+            "label": "./labelsTr/CT0051.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0052.nii.gz",
+            "label": "./labelsTr/CT0052.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0053.nii.gz",
+            "label": "./labelsTr/CT0053.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0054.nii.gz",
+            "label": "./labelsTr/CT0054.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0055.nii.gz",
+            "label": "./labelsTr/CT0055.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0056.nii.gz",
+            "label": "./labelsTr/CT0056.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0057.nii.gz",
+            "label": "./labelsTr/CT0057.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0058.nii.gz",
+            "label": "./labelsTr/CT0058.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0059.nii.gz",
+            "label": "./labelsTr/CT0059.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0060.nii.gz",
+            "label": "./labelsTr/CT0060.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0061.nii.gz",
+            "label": "./labelsTr/CT0061.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0062.nii.gz",
+            "label": "./labelsTr/CT0062.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0063.nii.gz",
+            "label": "./labelsTr/CT0063.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0064.nii.gz",
+            "label": "./labelsTr/CT0064.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0065.nii.gz",
+            "label": "./labelsTr/CT0065.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0066.nii.gz",
+            "label": "./labelsTr/CT0066.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0067.nii.gz",
+            "label": "./labelsTr/CT0067.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0068.nii.gz",
+            "label": "./labelsTr/CT0068.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0069.nii.gz",
+            "label": "./labelsTr/CT0069.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0070.nii.gz",
+            "label": "./labelsTr/CT0070.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0071.nii.gz",
+            "label": "./labelsTr/CT0071.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0072.nii.gz",
+            "label": "./labelsTr/CT0072.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0073.nii.gz",
+            "label": "./labelsTr/CT0073.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0074.nii.gz",
+            "label": "./labelsTr/CT0074.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0075.nii.gz",
+            "label": "./labelsTr/CT0075.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0076.nii.gz",
+            "label": "./labelsTr/CT0076.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0077.nii.gz",
+            "label": "./labelsTr/CT0077.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0078.nii.gz",
+            "label": "./labelsTr/CT0078.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0079.nii.gz",
+            "label": "./labelsTr/CT0079.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0080.nii.gz",
+            "label": "./labelsTr/CT0080.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0081.nii.gz",
+            "label": "./labelsTr/CT0081.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0082.nii.gz",
+            "label": "./labelsTr/CT0082.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0083.nii.gz",
+            "label": "./labelsTr/CT0083.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0084.nii.gz",
+            "label": "./labelsTr/CT0084.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0085.nii.gz",
+            "label": "./labelsTr/CT0085.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0086.nii.gz",
+            "label": "./labelsTr/CT0086.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0087.nii.gz",
+            "label": "./labelsTr/CT0087.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0088.nii.gz",
+            "label": "./labelsTr/CT0088.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0089.nii.gz",
+            "label": "./labelsTr/CT0089.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0090.nii.gz",
+            "label": "./labelsTr/CT0090.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0091.nii.gz",
+            "label": "./labelsTr/CT0091.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0092.nii.gz",
+            "label": "./labelsTr/CT0092.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0093.nii.gz",
+            "label": "./labelsTr/CT0093.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0094.nii.gz",
+            "label": "./labelsTr/CT0094.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0095.nii.gz",
+            "label": "./labelsTr/CT0095.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0096.nii.gz",
+            "label": "./labelsTr/CT0096.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0097.nii.gz",
+            "label": "./labelsTr/CT0097.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0098.nii.gz",
+            "label": "./labelsTr/CT0098.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0099.nii.gz",
+            "label": "./labelsTr/CT0099.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0100.nii.gz",
+            "label": "./labelsTr/CT0100.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0101.nii.gz",
+            "label": "./labelsTr/CT0101.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0102.nii.gz",
+            "label": "./labelsTr/CT0102.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0103.nii.gz",
+            "label": "./labelsTr/CT0103.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0104.nii.gz",
+            "label": "./labelsTr/CT0104.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0105.nii.gz",
+            "label": "./labelsTr/CT0105.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0106.nii.gz",
+            "label": "./labelsTr/CT0106.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0107.nii.gz",
+            "label": "./labelsTr/CT0107.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0108.nii.gz",
+            "label": "./labelsTr/CT0108.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0109.nii.gz",
+            "label": "./labelsTr/CT0109.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0110.nii.gz",
+            "label": "./labelsTr/CT0110.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0111.nii.gz",
+            "label": "./labelsTr/CT0111.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0112.nii.gz",
+            "label": "./labelsTr/CT0112.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0113.nii.gz",
+            "label": "./labelsTr/CT0113.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0114.nii.gz",
+            "label": "./labelsTr/CT0114.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0115.nii.gz",
+            "label": "./labelsTr/CT0115.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0116.nii.gz",
+            "label": "./labelsTr/CT0116.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0117.nii.gz",
+            "label": "./labelsTr/CT0117.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0118.nii.gz",
+            "label": "./labelsTr/CT0118.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0119.nii.gz",
+            "label": "./labelsTr/CT0119.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0120.nii.gz",
+            "label": "./labelsTr/CT0120.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0121.nii.gz",
+            "label": "./labelsTr/CT0121.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0122.nii.gz",
+            "label": "./labelsTr/CT0122.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0123.nii.gz",
+            "label": "./labelsTr/CT0123.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0124.nii.gz",
+            "label": "./labelsTr/CT0124.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0125.nii.gz",
+            "label": "./labelsTr/CT0125.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0126.nii.gz",
+            "label": "./labelsTr/CT0126.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0127.nii.gz",
+            "label": "./labelsTr/CT0127.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0128.nii.gz",
+            "label": "./labelsTr/CT0128.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0129.nii.gz",
+            "label": "./labelsTr/CT0129.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0130.nii.gz",
+            "label": "./labelsTr/CT0130.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0131.nii.gz",
+            "label": "./labelsTr/CT0131.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0132.nii.gz",
+            "label": "./labelsTr/CT0132.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0133.nii.gz",
+            "label": "./labelsTr/CT0133.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0134.nii.gz",
+            "label": "./labelsTr/CT0134.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0135.nii.gz",
+            "label": "./labelsTr/CT0135.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0136.nii.gz",
+            "label": "./labelsTr/CT0136.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0137.nii.gz",
+            "label": "./labelsTr/CT0137.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0138.nii.gz",
+            "label": "./labelsTr/CT0138.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0139.nii.gz",
+            "label": "./labelsTr/CT0139.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0140.nii.gz",
+            "label": "./labelsTr/CT0140.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0141.nii.gz",
+            "label": "./labelsTr/CT0141.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0142.nii.gz",
+            "label": "./labelsTr/CT0142.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0143.nii.gz",
+            "label": "./labelsTr/CT0143.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0144.nii.gz",
+            "label": "./labelsTr/CT0144.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0145.nii.gz",
+            "label": "./labelsTr/CT0145.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0146.nii.gz",
+            "label": "./labelsTr/CT0146.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0147.nii.gz",
+            "label": "./labelsTr/CT0147.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0148.nii.gz",
+            "label": "./labelsTr/CT0148.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0149.nii.gz",
+            "label": "./labelsTr/CT0149.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0150.nii.gz",
+            "label": "./labelsTr/CT0150.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0151.nii.gz",
+            "label": "./labelsTr/CT0151.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0152.nii.gz",
+            "label": "./labelsTr/CT0152.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0153.nii.gz",
+            "label": "./labelsTr/CT0153.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0154.nii.gz",
+            "label": "./labelsTr/CT0154.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0155.nii.gz",
+            "label": "./labelsTr/CT0155.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0156.nii.gz",
+            "label": "./labelsTr/CT0156.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0157.nii.gz",
+            "label": "./labelsTr/CT0157.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0158.nii.gz",
+            "label": "./labelsTr/CT0158.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0159.nii.gz",
+            "label": "./labelsTr/CT0159.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0160.nii.gz",
+            "label": "./labelsTr/CT0160.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0161.nii.gz",
+            "label": "./labelsTr/CT0161.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0162.nii.gz",
+            "label": "./labelsTr/CT0162.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0163.nii.gz",
+            "label": "./labelsTr/CT0163.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0164.nii.gz",
+            "label": "./labelsTr/CT0164.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0165.nii.gz",
+            "label": "./labelsTr/CT0165.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0166.nii.gz",
+            "label": "./labelsTr/CT0166.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0167.nii.gz",
+            "label": "./labelsTr/CT0167.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0168.nii.gz",
+            "label": "./labelsTr/CT0168.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0169.nii.gz",
+            "label": "./labelsTr/CT0169.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0170.nii.gz",
+            "label": "./labelsTr/CT0170.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0171.nii.gz",
+            "label": "./labelsTr/CT0171.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0172.nii.gz",
+            "label": "./labelsTr/CT0172.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0173.nii.gz",
+            "label": "./labelsTr/CT0173.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0174.nii.gz",
+            "label": "./labelsTr/CT0174.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0175.nii.gz",
+            "label": "./labelsTr/CT0175.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0176.nii.gz",
+            "label": "./labelsTr/CT0176.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0177.nii.gz",
+            "label": "./labelsTr/CT0177.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0178.nii.gz",
+            "label": "./labelsTr/CT0178.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0179.nii.gz",
+            "label": "./labelsTr/CT0179.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0180.nii.gz",
+            "label": "./labelsTr/CT0180.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0181.nii.gz",
+            "label": "./labelsTr/CT0181.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0182.nii.gz",
+            "label": "./labelsTr/CT0182.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0183.nii.gz",
+            "label": "./labelsTr/CT0183.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0184.nii.gz",
+            "label": "./labelsTr/CT0184.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0185.nii.gz",
+            "label": "./labelsTr/CT0185.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0186.nii.gz",
+            "label": "./labelsTr/CT0186.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0187.nii.gz",
+            "label": "./labelsTr/CT0187.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0188.nii.gz",
+            "label": "./labelsTr/CT0188.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0189.nii.gz",
+            "label": "./labelsTr/CT0189.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0190.nii.gz",
+            "label": "./labelsTr/CT0190.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0191.nii.gz",
+            "label": "./labelsTr/CT0191.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0192.nii.gz",
+            "label": "./labelsTr/CT0192.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0193.nii.gz",
+            "label": "./labelsTr/CT0193.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0194.nii.gz",
+            "label": "./labelsTr/CT0194.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0195.nii.gz",
+            "label": "./labelsTr/CT0195.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0196.nii.gz",
+            "label": "./labelsTr/CT0196.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0197.nii.gz",
+            "label": "./labelsTr/CT0197.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0198.nii.gz",
+            "label": "./labelsTr/CT0198.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0199.nii.gz",
+            "label": "./labelsTr/CT0199.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0200.nii.gz",
+            "label": "./labelsTr/CT0200.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0201.nii.gz",
+            "label": "./labelsTr/CT0201.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0202.nii.gz",
+            "label": "./labelsTr/CT0202.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0203.nii.gz",
+            "label": "./labelsTr/CT0203.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0204.nii.gz",
+            "label": "./labelsTr/CT0204.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0205.nii.gz",
+            "label": "./labelsTr/CT0205.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0206.nii.gz",
+            "label": "./labelsTr/CT0206.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0207.nii.gz",
+            "label": "./labelsTr/CT0207.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0208.nii.gz",
+            "label": "./labelsTr/CT0208.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0209.nii.gz",
+            "label": "./labelsTr/CT0209.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0210.nii.gz",
+            "label": "./labelsTr/CT0210.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0211.nii.gz",
+            "label": "./labelsTr/CT0211.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0212.nii.gz",
+            "label": "./labelsTr/CT0212.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0213.nii.gz",
+            "label": "./labelsTr/CT0213.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0214.nii.gz",
+            "label": "./labelsTr/CT0214.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0215.nii.gz",
+            "label": "./labelsTr/CT0215.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0216.nii.gz",
+            "label": "./labelsTr/CT0216.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0217.nii.gz",
+            "label": "./labelsTr/CT0217.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0218.nii.gz",
+            "label": "./labelsTr/CT0218.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0219.nii.gz",
+            "label": "./labelsTr/CT0219.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0220.nii.gz",
+            "label": "./labelsTr/CT0220.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0221.nii.gz",
+            "label": "./labelsTr/CT0221.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0222.nii.gz",
+            "label": "./labelsTr/CT0222.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0223.nii.gz",
+            "label": "./labelsTr/CT0223.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0224.nii.gz",
+            "label": "./labelsTr/CT0224.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0225.nii.gz",
+            "label": "./labelsTr/CT0225.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0226.nii.gz",
+            "label": "./labelsTr/CT0226.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0227.nii.gz",
+            "label": "./labelsTr/CT0227.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0228.nii.gz",
+            "label": "./labelsTr/CT0228.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0229.nii.gz",
+            "label": "./labelsTr/CT0229.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0230.nii.gz",
+            "label": "./labelsTr/CT0230.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0231.nii.gz",
+            "label": "./labelsTr/CT0231.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0232.nii.gz",
+            "label": "./labelsTr/CT0232.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0233.nii.gz",
+            "label": "./labelsTr/CT0233.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0234.nii.gz",
+            "label": "./labelsTr/CT0234.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0235.nii.gz",
+            "label": "./labelsTr/CT0235.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0236.nii.gz",
+            "label": "./labelsTr/CT0236.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0237.nii.gz",
+            "label": "./labelsTr/CT0237.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0238.nii.gz",
+            "label": "./labelsTr/CT0238.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0239.nii.gz",
+            "label": "./labelsTr/CT0239.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0240.nii.gz",
+            "label": "./labelsTr/CT0240.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0241.nii.gz",
+            "label": "./labelsTr/CT0241.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0242.nii.gz",
+            "label": "./labelsTr/CT0242.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0243.nii.gz",
+            "label": "./labelsTr/CT0243.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0244.nii.gz",
+            "label": "./labelsTr/CT0244.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0245.nii.gz",
+            "label": "./labelsTr/CT0245.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0246.nii.gz",
+            "label": "./labelsTr/CT0246.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0247.nii.gz",
+            "label": "./labelsTr/CT0247.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0248.nii.gz",
+            "label": "./labelsTr/CT0248.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0249.nii.gz",
+            "label": "./labelsTr/CT0249.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0250.nii.gz",
+            "label": "./labelsTr/CT0250.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0251.nii.gz",
+            "label": "./labelsTr/CT0251.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0252.nii.gz",
+            "label": "./labelsTr/CT0252.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0253.nii.gz",
+            "label": "./labelsTr/CT0253.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0254.nii.gz",
+            "label": "./labelsTr/CT0254.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0255.nii.gz",
+            "label": "./labelsTr/CT0255.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0256.nii.gz",
+            "label": "./labelsTr/CT0256.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0257.nii.gz",
+            "label": "./labelsTr/CT0257.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0258.nii.gz",
+            "label": "./labelsTr/CT0258.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0259.nii.gz",
+            "label": "./labelsTr/CT0259.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0260.nii.gz",
+            "label": "./labelsTr/CT0260.nii.gz"
+        },
+        {
+            "image": "./imagesTr/CT0261.nii.gz",
+            "label": "./labelsTr/CT0261.nii.gz"
+        }
+    ]
+}
